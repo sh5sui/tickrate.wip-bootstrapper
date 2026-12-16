@@ -7,5 +7,3 @@ It checks for updates on every launch and preserves your saved login and history
 
 You can optionally download `start.bat` into the same folder and run that.
 A valid tickrate license is required. Type `$help` in Discord for commands.
-
-This repository distributes compiled releases. Application source is not published here.
